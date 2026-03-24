@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva - Kaelum Palace</title>
+</head>
+<body>
+    <h1>Haga su reserva</h1>
+    <form action="procesareserva.php" method="GET"> <!--el action indica a que archivo se envian los datos del formulario-->
+    <fieldset> <!--agrupa campos con un recuadro-->
+        <legend>Datos personales</legend>
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" maxlength="50" autofocus><br>
+            <label for="apellidos">Apellidos:</label><br>
+            <input type="text" id="apellidos" name="apellidos" maxlength="100" autofocus><br>
+            <label for="dni">DNI</label><br>
+            <input type="text" id="dni" maxlength="10" placeholder="Dni con letra"><br>
+            <label for="numTelef">Número de teléfono:</label><br>
+            <input type="text" id="numTelef" name="telefono" maxlength="9" autofocus><br>
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>Datos de su estancia</legend>
+        <p>Habitación:</p>
+            <input type="radio" id="individual" name="Habitación" value="Individual"> <!--radio para seleccionar una opcion del grupo-->
+            <label for="individual">Individual</label>
+            <input type="radio" id="doble" name="Habitación" value="Doble">
+            <label for="doble">Doble</label>
+            <input type="radio" id="triple" name="Habitación" value="Triple"> 
+            <label for="triple">Triple</label><br><br>
+
+        <label for="personas">Número de personas:</label>
+        <select name="personas" id="personas"> <!--select para desplegable-->
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+        </select> <br><br>
+
+        <input type="checkbox" id="mascotas" name="mascotas" value="si"> <!--marcada o no marcada-->
+        <label for="mascotas">Llevo mascotas</label><br><br>
+
+        <label for="fecha_llegada">Fecha de llegada:</label>
+        <input type="date" id="fecha_llegada" name="fecha_llegada"><br><br>
+
+        <label for="hora_llegada">Hora de llegada:</label>
+        <input type="time" id="hora_llegada" name="hora_llegada">
+        
+    </fieldset>
+    <br><br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Reiniciar">
+    
+    </form>
+<br>
+<a href="index.html">Volver</a>
+</body>
+</html>
